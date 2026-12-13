@@ -27,6 +27,10 @@
     <string name="_7_days">7 дней</string>
     <string name="sleepStats">Статистика сна</string>
     <string name="avgSleepQuality">Среднее качество сна</string>
+    <string name="tg_sleep_mins">Желаемая продолжительность сна</string>
+    <string name="tg_bedtime_minutes">Желаемое время отхода ко сну</string>
+    <string name="sleep_notif">Уведомление о сне</string>
+    <string name="save">Сохранить</string>
 
     <!-- для правильных окончаний -->
     <plurals name="awakenings_count">

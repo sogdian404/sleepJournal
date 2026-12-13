@@ -11,6 +11,7 @@ import androidx.lifecycle.lifecycleScope
 import androidx.navigation.fragment.NavHostFragment
 import androidx.navigation.ui.setupWithNavController
 import com.example.sleepjournal.DataClasses.AppDatabase
+import com.example.sleepjournal.notifications.SleepNotificationHelper
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.delay
@@ -31,6 +32,7 @@ class MainActivity : AppCompatActivity() {
             keepSplash = false
         }
         super.onCreate(savedInstanceState)
+        SleepNotificationHelper.createNotificationChannel(this)
         enableEdgeToEdge()
         setContentView(R.layout.activity_main)
 

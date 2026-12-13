@@ -103,7 +103,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="16dp"
-                        android:text="0 ч 00 мин"
+                        tools:text="0 ч 00 мин"
                         android:textColor="?attr/colorOnSurface"
                         android:textSize="30sp"
                         android:textStyle="bold"
@@ -155,7 +155,7 @@
                            android:layout_width="wrap_content"
                            android:layout_height="wrap_content"
                            android:id="@+id/avgSleepQuality"
-                           android:text="0.0 из 5"
+                           tools:text="0.0 из 5"
                            android:textColor="?attr/colorOnSurface"
                            android:textSize="30sp"
                            android:textStyle="bold"/>
